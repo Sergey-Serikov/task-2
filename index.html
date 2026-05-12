@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кейс 2 — Counter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="counter-card" aria-label="Приложение счетчик">
+      <h1>Счётчик</h1>
+
+      <div id="result" class="result result-zero" aria-live="polite">0</div>
+
+      <div class="buttons">
+        <button id="minusBtn" class="btn" type="button">− Минус</button>
+        <button id="plusBtn" class="btn" type="button">+ Плюс</button>
+      </div>
+
+      <div id="message" class="message" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
